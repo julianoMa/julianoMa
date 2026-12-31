@@ -1,6 +1,6 @@
-<p align="center"><img src="https://github.com/user-attachments/assets/aca37c47-bdc7-4017-bf83-403c154633ae"></p>
-
 # 🐠 Juliano Martins
+
+<p align="center"><img src="https://github.com/user-attachments/assets/aca37c47-bdc7-4017-bf83-403c154633ae"></p>
 
 ## 🎬 Qui suis-je ?
 Hey ! Je suis en terminale STI2D option SIN dans un lycée du Sud-Ouest de la France, et je code surtout en Python.

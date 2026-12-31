@@ -23,6 +23,8 @@ L'écran d'une imprimante 3D (Ender 3 V2) réutilisé pour afficher l'état de m
 Un programme pour consulter son ENT EcoleDirecte, emploi du temps, devoirs, et messages, le tout en ligne de commande. 
 Le projet date de 2024 et n'est plus maintenu.
 
+[Lien vers le repo](https://github.com/julianoMa/ecoledirecte-terminal-client)
+
 ## 🛠️ Technos utilisées
 - **Souvent :** Python, SQLite, HTML/CSS, Linux.
 - **Un peu :** Arduino.

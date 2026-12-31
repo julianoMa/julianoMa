@@ -1,8 +1,8 @@
-# 🌈 Le Monde Incroyable de **Juliano** 🐠
-
 <p align="center"><img src="https://github.com/user-attachments/assets/aca37c47-bdc7-4017-bf83-403c154633ae"></p>
 
-## 🎬 Juliano Martins
+# 🐠 Juliano Martins
+
+## 🎬 Qui suis-je ?
 Hey ! Je suis en terminale STI2D option SIN dans un lycée du Sud-Ouest de la France, et je code surtout en Python.
 Je cherche **une alternance pour septembre 2027** en BTS SIO. 
 

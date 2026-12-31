@@ -33,7 +33,3 @@ Le projet date de 2024 et n'est plus maintenu.
 ## 📫 Contactez moi
 - 🐙 GitHub: [@julianoMa](https://github.com/julianoMa)  
 - 💌 Email: juliano.martins81000@gmail.com 
-
----
-
-<p align="center"> <img src="https://github.com/user-attachments/assets/4e27c2e5-12ed-495d-9742-3dcf90f305ff"> </p>
